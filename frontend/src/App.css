@@ -120,3 +120,46 @@ header {
     background: #359381;
     color: #fff;
 }
+
+@media (max-width: 768px) {
+    header {
+        padding: 16px;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .logo {
+        margin-right: 0;
+    }
+
+    .navigation {
+        display: flex;
+    }
+
+    .navigation a {
+        margin: 0;
+        padding: 6px 10px;
+    }
+
+    .parallax {
+        overflow: hidden;
+    }
+
+    .parallax img {
+        height: 100%;
+        object-fit: cover;
+    }
+
+    #text {
+        font-size: 3em;
+    }
+
+    .parallax section {
+        font-size: 1.75rem;
+        white-space: nowrap;
+    }
+
+    .sec {
+        padding: 40px 20px;
+    }
+}
