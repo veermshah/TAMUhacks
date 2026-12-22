@@ -39,7 +39,7 @@ function PortfolioChart() {
         ],
         datasets: [
             {
-                label: "# of Votes",
+                label: "Weight",
                 data: [12, 19, 3, 5, 2, 3, 23, 5, 2, 3, 2],
                 backgroundColor: [
                     "rgba(255, 99, 132, 0.2)",
@@ -84,7 +84,7 @@ function PortfolioChart() {
 
     return (
         <div className="App">
-            <div className="min-w-[600px] w-3/7">
+            <div className="w-full lg:min-w-[600px]">
                 <Pie data={data} options={options}></Pie>
             </div>
         </div>

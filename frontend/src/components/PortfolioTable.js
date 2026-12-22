@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 const StockTable = ({ stocks }) => {
     const navigate = useNavigate();
     return (
-        <div className="max-w-md mx-auto ml-12 mt-15">
+        <div className="max-w-md mx-auto lg:ml-12 mt-15">
             {" "}
             {/* Adjust max width as needed */}
             <table className="border-collapse w-full">

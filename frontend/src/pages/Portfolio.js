@@ -40,21 +40,28 @@ export default function Portfolio() {
         // Add more stock data as needed
     ];
     const navigate = useNavigate();
+    const risk = parseFloat(localStorage.getItem("risk"));
 
     return (
         <div>
             <Header active="portfolio" />
             <h1 className="text-3xl font-semibold text-black pt-20 mt-10 ml-12">
-                USER: Veer Shah
+                Your portfolio
             </h1>
             <h1 className="text-xl font-semibold text-black mt-2 ml-12">
-                Risk Aversion Score: {Math.round(localStorage.risk * 100) / 100}
+                {Number.isFinite(risk) ? (
+                    `Risk Aversion Score: ${Math.round(risk * 100) / 100}`
+                ) : (
+                    <a href="/advisor" className="underline">
+                        Take the risk questionnaire to get your score
+                    </a>
+                )}
             </h1>
-            <div className="flex mt-2">
-                <div className="w-1/2 pr-10" style={{ marginTop: '20px' }}>
+            <div className="flex flex-col lg:flex-row mt-2">
+                <div className="w-full overflow-x-auto lg:w-1/2 lg:pr-10" style={{ marginTop: '20px' }}>
                     <PortfolioTable stocks={stocks} />
                 </div>
-                <div className="w-1/2">
+                <div className="w-full lg:w-1/2">
                     <PortfolioChart />
                 </div>
             </div>
