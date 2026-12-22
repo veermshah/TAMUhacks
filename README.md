@@ -13,4 +13,4 @@ You answer a short risk questionnaire and Moneyplant turns it into a sector port
 - `backend/` and `MPAPI/`: the API and the forecasting and portfolio models
 - `frontend/`: the web app
 
-[Live demo](https://www.veermickey.com/demos/moneyplant/) · [Devpost](https://devpost.com/software/moneyplant-vjar92) · [Write-up](https://www.veermickey.com/projects/moneyplant/)
+[Live demo](https://www.veermshah.com/demos/moneyplant/) · [Devpost](https://devpost.com/software/moneyplant-vjar92) · [Write-up](https://www.veermshah.com/projects/moneyplant/)
